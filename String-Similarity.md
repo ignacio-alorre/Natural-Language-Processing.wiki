@@ -42,7 +42,7 @@ println(hammingDistanceNormalized("arrow", "arow"))
 
 ```scala
   def hammingDistance(str1 : String, str2 : String) : Int = {
-    // The difference in length between both strings will be operations, deletions for example
+    // The difference in length between both strings will represent an initial number of variations
     var diffLength = Math.abs(str1.size-str2.size)
 
     // To avoid null pointer we need to identify the shortest string
@@ -52,7 +52,7 @@ println(hammingDistanceNormalized("arrow", "arow"))
       (str1, str2)
     }
 
-    // Now we compare the number of differences between both strings, each difference will represent an operation
+    // Now we compare the number of variations between the strings
     for(e <- 0 to shortStr.size-1){
       if(shortStr (e) != longStr (e))
         diffLength += 1
@@ -62,6 +62,17 @@ println(hammingDistanceNormalized("arrow", "arow"))
   }
 ```
 
+### Levenshtein distance
+
+This distance is computed by finding the number of edits which will transform one string to another. The transformations allowed are insertion (adding a new character), deletion (deleting a character) and substitution (replace one character by another). By performing these three operations, the algorithm tries to modify first string to match the second one. In the end we get a edit distance. 
+
+Examples:
+
+>> textdistance.levenshtein('arrow', 'arow')
+1
+>> textdistance.levenshtein.normalized_similarity('arrow', 'arow')
+0.8
+As evident, if we insert one ‘r’ in string 2 i.e. ‘arow’, it becomes same as the string 1. Hence, the edit distance is 1. Similar with hamming distance, we can generate a bounded similarity score between 0 and 1. The similarity score is 80%, huge improvement over the last algorithm.
 
 
 Source: https://itnext.io/string-similarity-the-basic-know-your-algorithms-guide-3de3d7346227
