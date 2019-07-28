@@ -33,10 +33,10 @@ println(hammingDistanceNormalized("arrow", "arow"))
 // 0.4
 ```
 
-**Case 1**: The two strings vary only at the 3rd position, so the edit distance is 1.
-**Case 2**: Since we have 4 letters and one is different, only 75% are the same
-**Case 3**: There is only one missing r, but that moved left the rest of the characters, so positions 3rd, 4th and 5th are different. So the distance is 3
-**Case 4**: Only 2 out of the 5 letters of the longest string are the same
+* **Case 1**: The two strings vary only at the 3rd position, so the edit distance is 1.
+* **Case 2**: Since we have 4 letters and one is different, only 75% are the same
+* **Case 3**: There is only one missing r, but that moved left the rest of the characters, so positions 3rd, 4th and 5th are different. So the distance is 3
+* **Case 4**: Only 2 out of the 5 letters of the longest string are the same
 
 
 Source: https://itnext.io/string-similarity-the-basic-know-your-algorithms-guide-3de3d7346227
