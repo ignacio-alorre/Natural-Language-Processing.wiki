@@ -17,19 +17,19 @@ This distance is computed by overlaying one string over another and finding the 
 
 ```scala
 // Case 1
-println(hammingDistance('text', 'test'))
+println(hammingDistance("text", "test"))
 // 1
 
 // Case 2
-println(hammingDistanceNormalized('text', 'test'))
+println(hammingDistanceNormalized("text", "test"))
 // 0.75
 
 // Case 3
-println(hammingDistance('arrow', 'arow'))
+println(hammingDistance("arrow", "arow"))
 // 3
 
 // Case 4
-println(hammingDistanceNormalized('arrow', 'arow'))
+println(hammingDistanceNormalized("arrow", "arow"))
 // 0.4
 ```
 
