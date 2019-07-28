@@ -42,19 +42,22 @@ Implementation in Scala
 
 ```scala
   def hammingDistance(str1 : String, str2 : String) : Int = {
+    // The difference in length between both strings will be operations, deletions for example
     var diffLength = Math.abs(str1.size-str2.size)
-    // To avoid null pointer exceptions we need to iterate trough the shortest string
-    if(str1.size > str2.size) {
-      for(e <- 0 to str2.size-1){
-        if(str1(e) != str2(e))
-          diffLength += 1
-      }
+
+    // To avoid null pointer we need to identify the shortest string
+    val (shortStr, longStr) = if(str1.size > str2.size) {
+      (str2, str1)
     }else{
-      for(e <- 0 to str1.size-1){
-        if(str1(e) != str2(e))
-          diffLength += 1
-      }
+      (str1, str2)
     }
+
+    // Now we compare the number of differences between both strings, each difference will represent an operation
+    for(e <- 0 to shortStr .size-1){
+      if(shortStr (e) != longStr (e))
+        diffLength += 1
+    }
+
     diffLength
   }
 ```
