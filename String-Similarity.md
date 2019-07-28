@@ -38,7 +38,7 @@ println(hammingDistanceNormalized("arrow", "arow"))
 * **Case 3**: There is only one missing r, but that moved left the rest of the characters, so positions 3rd, 4th and 5th are different. So the distance is 3
 * **Case 4**: Only 2 out of the 5 letters of the longest string are the same
 
-Implementation in Scala
+**Implementation in Scala**
 
 ```scala
   def hammingDistance(str1 : String, str2 : String) : Int = {
@@ -61,6 +61,7 @@ Implementation in Scala
     diffLength
   }
 ```
+
 
 
 Source: https://itnext.io/string-similarity-the-basic-know-your-algorithms-guide-3de3d7346227
