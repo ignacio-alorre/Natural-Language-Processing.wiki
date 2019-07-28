@@ -53,7 +53,7 @@ Implementation in Scala
     }
 
     // Now we compare the number of differences between both strings, each difference will represent an operation
-    for(e <- 0 to shortStr .size-1){
+    for(e <- 0 to shortStr.size-1){
       if(shortStr (e) != longStr (e))
         diffLength += 1
     }
