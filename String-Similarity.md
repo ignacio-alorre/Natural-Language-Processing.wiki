@@ -68,11 +68,30 @@ This distance is computed by finding the number of edits which will transform on
 
 Examples:
 
->> textdistance.levenshtein('arrow', 'arow')
-1
->> textdistance.levenshtein.normalized_similarity('arrow', 'arow')
-0.8
-As evident, if we insert one ‘r’ in string 2 i.e. ‘arow’, it becomes same as the string 1. Hence, the edit distance is 1. Similar with hamming distance, we can generate a bounded similarity score between 0 and 1. The similarity score is 80%, huge improvement over the last algorithm.
+```scala
+// Case 1
+levenshteinDistance('arrow', 'arow')
+// 1
 
+// Case 2
+levenshteinDistanceNorm('arrow', 'arow')
+// 0.8
+```
+
+* **Case 1**: If we insert one 'r' in string 2 i.e. 'arow', it becomes same as the string 1. So the edit distance is 1. 
+* **Case 2**: After normalising the distance the similarity score is 80%, huge improvement over the last algorithm.
+
+**Implementation in Scala**
+
+```scala
+  
+
+  def levenshteinDistance[A](a: Iterable[A], b: Iterable[A]) : Int = {
+    ((0 to b.size).toList /: a)((prev, x) =>
+      (prev zip prev.tail zip b).scanLeft(prev.head + 1) {
+        case (h, ((d, v), y)) => min(min(h + 1, v + 1), d + (if (x == y) 0 else 1))
+      }) last
+  }
+```
 
 Source: https://itnext.io/string-similarity-the-basic-know-your-algorithms-guide-3de3d7346227
