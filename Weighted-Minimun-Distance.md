@@ -43,11 +43,11 @@ If so, we don't want to penalize gaps at the end.
 
 The changes in the algorithm are mostly to remove the penalization at the beginning. So we can start our path at a random point.
 
-<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd4.png" alt="wmd4" width="600"/>
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd4.png" alt="wmd4" width="300"/>
 
 And for termination, instead of looking for the right bottom corner, we look for a place where we have a maximum value.
 
-<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd5.png" alt="wmd5" width="600"/>
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd5.png" alt="wmd5" width="300"/>
 
 <u>**Graphical comparison between both algorithms**</u>
 
@@ -69,7 +69,7 @@ Idea: Ignore badly aligning regions
 
 Modifications to Needleman-Wunsch:
 
-<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd8.png" alt="wmd8" width="600"/>
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd8.png" alt="wmd8" width="400"/>
 							
 By adding the option of 0, we let ourself to start all over again from 0 if things are very different
 
