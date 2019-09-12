@@ -69,24 +69,26 @@ Idea: Ignore badly aligning regions
 
 Modifications to Needleman-Wunsch:
 
-<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd8.png" alt="wmd8" width="400"/>
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd9.png" alt="wmd9" width="400"/>
 							
 By adding the option of 0, we let ourself to start all over again from 0 if things are very different
 
-<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd9.png" alt="wmd9" width="600"/><br>
-
-<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd10.png" alt="wmd10" width="600"/>
-
-Example
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd10.png" alt="wmd10" width="400"/><br>
 
 <img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd11.png" alt="wmd11" width="600"/>
 
-We fill the matrix following the algorithm, and we see two cells with maximun distance, to trace back from
-
-So for each case
+Example
 
 <img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd12.png" alt="wmd12" width="600"/>
 
-And for the other one
+We fill the matrix following the algorithm, and we see two cells with maximun distance, to trace back from
 
 <img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd13.png" alt="wmd13" width="600"/>
+
+So for each case
+
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd14.png" alt="wmd14" width="600"/>
+
+And for the other one
+
+<img src="/ignacio-alorre/NaturalProcessingLanguage/blob/master/_Images/TextClass/wmd15.png" alt="wmd15" width="600"/>
