@@ -109,7 +109,7 @@ print(word_tokenize(sample_text_NSW))
 
 ### Custom stop words
 
-```ptyhon
+```python
 # importing NLTK libarary stopwords 
 import nltk
 from nltk.corpus import stopwords
