@@ -44,6 +44,7 @@ It is a suite of libraries and programs for symbolic and statistical Natural Lan
 # importing NLTK libarary stopwords 
 import nltk
 from nltk.corpus import stopwords
+# Downloader below may not work behind a proxy. You may get an error of type https://stackoverflow.com/q/52076153/1773841
 nltk.download('stopwords')
 nltk.download('punkt')
 from nltk.tokenize import word_tokenize
