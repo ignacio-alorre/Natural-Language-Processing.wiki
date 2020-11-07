@@ -109,6 +109,8 @@ print(word_tokenize(sample_text_NSW))
 
 ### Custom stop words
 
+If you feel that the default stop words in any python NLP language tool are too many and are causing loss of information, or are too less to remove all unnecessary words in your corpus, then we can opt for custom stop words list.
+
 ```python
 # importing NLTK libarary stopwords 
 import nltk
@@ -119,7 +121,6 @@ stopwords_default = stopwords.words('english')
 print(len(stopwords_defaut))
 
 stopwords_default.append('like')
-, 'marvel', 'ghost'])
 print(len(stopwords_default))
 
 # for adding multiple words
